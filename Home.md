@@ -1,7 +1,7 @@
 Welcome to the ImagePooling wiki!
 # Different type of pooling methods
-## Max Pooling 👍 
-### In max pooling we picking up the max number from the Pooling box
+1. ## Max Pooling 👍 
+In max pooling we picking up the max number from the Pooling box in this case it will be 4 * 4 pixels matrix.
 ![Max Poolling](https://github.com/shalayiding/ImagePooling/blob/master/wiki%20source/max_explian.PNG)
 
     def Matrix_Max(R_matrix, G_matrix, B_matrix):
