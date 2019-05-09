@@ -2,6 +2,7 @@ Welcome to the ImagePooling wiki!
 # Different type of pooling methods
 ## Max Pooling 👍 
 ### In max pooling we picking up the max number from the Pooling box
+![Max Poolling](https://github.com/shalayiding/ImagePooling/blob/master/wiki%20source/max_explian.PNG)
 
     def Matrix_Max(R_matrix, G_matrix, B_matrix):
         RGB_matrix = [0, 0, 0]
