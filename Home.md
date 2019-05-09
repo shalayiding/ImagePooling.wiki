@@ -23,3 +23,7 @@ In max pooling we picking up the max number from the Pooling box in this case it
                 RGB_matrix[2] = max(value)
 
         return RGB_matrix
+
+Result : 
+![Max Pooling Result](https://github.com/shalayiding/ImagePooling/blob/master/max_value.png)
+![Orginal Image](https://github.com/shalayiding/ImagePooling/blob/master/Lenna_test.png)
