@@ -3,8 +3,7 @@ Welcome to the ImagePooling wiki!
 ## Max Pooling 👍 
 ### In max pooling we picking up the max number from the Pooling box
 
-
-`def Matrix_Max(R_matrix, G_matrix, B_matrix):
+    def Matrix_Max(R_matrix, G_matrix, B_matrix):
     RGB_matrix = [0, 0, 0]
     RGB_matrix[0] = max(R_matrix[0])
     RGB_matrix[1] = max(G_matrix[0])
@@ -23,4 +22,3 @@ Welcome to the ImagePooling wiki!
             RGB_matrix[2] = max(value)
 
     return RGB_matrix
-`
